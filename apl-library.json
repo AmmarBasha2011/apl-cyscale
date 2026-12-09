@@ -1,20 +1,20 @@
 {
-  "name": "cyscale",
-  "package": "cyscale",
-  "version": "1.0.0",
-  "title": "مكتبة cyscale — مكتبة benchmarks للغة APL للغة APL",
-  "description": "مكتبة benchmarks للغة APL. كلمات عربية للغة APL تلف حزمة benchmarks.",
-  "entry": "cyscale_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cyscale"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cyscale"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cyscale"
+ "name": "cyscale",
+ "package": "cyscale",
+ "version": "1.0.0",
+ "title": "مكتبة cyscale للغة APL",
+ "description": "مكتبة benchmarks للغة APL. كلمات عربية للغة APL تلف حزمة benchmarks.",
+ "entry": "cyscale_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cyscale"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cyscale"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cyscale"
 }
